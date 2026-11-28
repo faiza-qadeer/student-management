@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+backend/database.db
+node_modules/
+jmeter.log
+.env
+.env.*
+!.env.example
