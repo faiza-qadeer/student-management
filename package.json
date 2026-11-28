@@ -1,0 +1,24 @@
+{
+  "name": "student-management",
+  "version": "1.0.0",
+  "description": "![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)\r ![Flask](https://img.shields.io/badge/Flask-2.3-black?logo=flask)\r ![SQLite](https://img.shields.io/badge/SQLite-3-blue?logo=sqlite)\r ![HTML](https://img.shields.io/badge/HTML5-CSS3-orange?logo=html5)\r ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)\r ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RijanBhattarai/student-management.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RijanBhattarai/student-management/issues"
+  },
+  "homepage": "https://github.com/RijanBhattarai/student-management#readme",
+  "dependencies": {
+    "selenium-webdriver": "^4.54.0"
+  }
+}

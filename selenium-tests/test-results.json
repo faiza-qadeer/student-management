@@ -1,0 +1,14 @@
+[
+  {
+    "testName": "SEL-01: Dashboard and Students Navigation",
+    "status": "PASS"
+  },
+  {
+    "testName": "SEL-02: Search Existing Student",
+    "status": "PASS"
+  },
+  {
+    "testName": "SEL-03: Empty Student Form Validation",
+    "status": "PASS"
+  }
+]
